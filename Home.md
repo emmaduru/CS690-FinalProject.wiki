@@ -64,7 +64,8 @@ We create a software to help a user build and track healthy habits
       * [UC3-NFR3: The text for the completed habits should be green and the text for the uncompleted habits should be red.](https://github.com/emmaduru/CS690-FinalProject/issues/16)
 
 ### Constraints
-The project should use .NET 8.0 and should produce a console project as the user interface.
+* The project should use .NET 8.0.
+* The project should produce a console project as the user interface.
 
 
    
