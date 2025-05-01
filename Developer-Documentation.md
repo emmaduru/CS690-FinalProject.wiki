@@ -6,7 +6,7 @@ This document is about how to replicate the development environment for this pro
 
 ### Clone the repository in your local
 * Run the following command to clone it in your local
-  * `git clone https://github.com/hergin/CS690-BusShuttleProject`
+  * `git clone https://github.com/emmaduru/CS690-FinalProject`
 
 ### Testing
   * CD into the solution folder
