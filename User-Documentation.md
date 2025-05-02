@@ -6,7 +6,7 @@ This document is to show how to run and the Habit Tracker application.
 ### Usage
 * You will face a menu to select what you want to.
 
-![1](https://github.com/user-attachments/assets/e37703f5-3489-451e-9f67-0f8a7fbea25c)
+  ![1-1](https://github.com/user-attachments/assets/2bdeb3a9-3607-4427-9a55-a0d270954b32)
 
 * Select `Add habit` to add a new habit
  
@@ -39,13 +39,38 @@ This document is to show how to run and the Habit Tracker application.
     
     ![3](https://github.com/user-attachments/assets/d41dab15-1874-4d2e-9b77-ab314727ff01)
 
-  * Click habit
+  * Confirm your choice or go back to choosing habit
+    
+    ![11](https://github.com/user-attachments/assets/70097f08-7cda-4c4d-8118-5b3071c4ec30)
+
+  * See confirmation message if you click `Yes`
 
     ![7](https://github.com/user-attachments/assets/26ded593-6310-4e26-aabb-79a94bdc64e9)
 
+* Select `Delete all habits` to delete all stored habits
+
+  * Confirm your choice or go back 
+    
+    ![12](https://github.com/user-attachments/assets/05af477a-6f9c-4fb4-bc62-a0b0beb54176)
+  
+  * See confirmation message if you click `Yes`
+
+    ![13](https://github.com/user-attachments/assets/9dced451-7d24-4e20-8ff3-dee7c10996df)
+
+* Select `Reset all inputs` to view a report of your habits
+  
+  * Confirm your choice or go back
+
+    ![9](https://github.com/user-attachments/assets/3a2815f4-a0ff-414e-87c5-c2591fc1b8da)
+
+  * See confirmation message if you click `Yes`
+  
+    ![10](https://github.com/user-attachments/assets/e6474361-d600-4547-90f0-250dfc6f3111)
+
+
 * Select `View report` to view a report of your habits
   
-  ![8](https://github.com/user-attachments/assets/1419422e-6156-4e7c-9a74-cbd644ca617a)
+  ![15](https://github.com/user-attachments/assets/d7793f5d-e7a9-4e65-9549-7dcdcde25633)
 
 * To exit the program, select `Exit program`
 
